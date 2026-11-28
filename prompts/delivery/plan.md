@@ -151,7 +151,7 @@ Do not add a second design-approval prompt after the complete plan unless a mate
 [Plain-language result and acceptance criteria]
 
 ### Scope
-**Planning session:** [evidence inspected; state that no project files were changed and no commands/tests were run. Content-free context metrics may have been recorded; no durable knowledge was written.]
+**Planning session:** [evidence inspected; state that no project files were changed and no commands/tests were run; no durable knowledge was written.]
 
 **Proposed implementation scope (not authorized until `/implement`):** [included files/actions and explicit exclusions]
 

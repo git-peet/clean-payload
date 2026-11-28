@@ -40,8 +40,9 @@ After the checkpoint disposition and standard implementation log are complete, r
 - **Validation**: Exact focused tests/checks run and their results; state anything blocked or not run.
 - **Knowledge disposition**: Counts and IDs staged to `knowledge-pending`, promoted to active knowledge, left pending, or left task-local; if none, say no eligible candidates were found. Always check the approved checkpoint for `handoff_candidates`; summarize relevant IDs and outcomes without dumping checkpoint JSON.
 - **Implementation log**: The standard log path and whether it was written or appended; note any write failure.
-- **Metrics**: Relevant content-free event types/count changes, interpreted alongside tool outcomes; do not treat event counts alone as proof of complete retrieval.
 - **Checkpoint disposition**: Whether retained for `/premortem` or deleted after explicit approval.
+
+AgenticLab telemetry is workspace-local state. Do not include metric events, counts, or internal adapter outcomes in plans, implementation logs, or completion reports. Metrics remain in `.pi/metrics/` for external evaluation tooling. Report only user-visible knowledge disposition.
 
 Do not delete `AgenticLab/knowledge/checkpoints/plan-checkpoint.json` during this workflow. Deletion requires explicit user approval after implementation completion.
 
