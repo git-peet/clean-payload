@@ -108,6 +108,9 @@ const SHELL_CANNOT_WRITE_COMMANDS = new Set([
   "echo", "printf",
   // Query-only system info. `date` is checked for its setting flags below.
   "date", "whoami", "id", "uname", "hostname", "nproc", "tty",
+  // Existence and type tests. Neither can write a file, and the initialization
+  // flow explicitly permits a direct `test -e <exact path>` preflight check.
+  "test", "[",
 ]);
 
 // Verbs in SHELL_CANNOT_WRITE_COMMANDS that can still change state with a flag.
